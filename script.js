@@ -15,13 +15,13 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
   })
   
     // Add a variable "pet_info" equal to a object with the name (string), weight (number), and happiness (number) of your pet
-    var pet_info = {name:"My Pet Name", weight:10, happiness:10, sleep_counter: 0};
+    var pet_info = {name:"My Pet Name", weight:"10", happiness:10, sleep_counter: 0};
   
     function clickedTreatButton() {
       // Increase pet happiness
       // Increase pet weight
       pet_info.happiness = Math.max(0, pet_info.happiness + 2);
-      pet_info.weight = Math.max(0, pet_info.weight + 1)
+      pet_info.weight = Math.max(0, pet_info.weight + "1")
       showPopup("Thanks for the treat!")
       showPetImage("Food")
       updatePetInfoInHtml();
